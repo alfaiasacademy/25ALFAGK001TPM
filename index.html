@@ -1,0 +1,1957 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFA IAS ACADEMY - General Knowledge [Code-25ALFAGK001T QUIZ]</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Sans Tamil -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Global Anti-Copy & Text Selection Prevention */
+        * {
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        body {
+            font-family: 'Noto Sans Tamil', 'Inter', system-ui, sans-serif;
+            background-color: #f1f5f9;
+            color: #0f172a;
+        }
+
+        /* Hide content during print attempts */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        /* Custom Checkbox Styling */
+        .custom-checkbox {
+            appearance: none;
+            -webkit-appearance: none;
+            width: 1.35rem;
+            height: 1.35rem;
+            border: 2px solid #94a3b8;
+            border-radius: 0.375rem;
+            background-color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.15s ease-in-out;
+            flex-shrink: 0;
+        }
+
+        .custom-checkbox:checked {
+            background-color: #1e3a8a;
+            border-color: #1e3a8a;
+        }
+
+        .custom-checkbox:checked::after {
+            content: '';
+            width: 0.38rem;
+            height: 0.72rem;
+            border: solid #ffffff;
+            border-width: 0 2.5px 2.5px 0;
+            transform: rotate(45deg) translate(-1px, -1px);
+        }
+
+        .custom-checkbox.correct-box:checked {
+            background-color: #15803d;
+            border-color: #15803d;
+        }
+
+        .custom-checkbox.wrong-box:checked {
+            background-color: #b91c1c;
+            border-color: #b91c1c;
+        }
+
+        /* Formatted Question Text for Match Lists & Statements */
+        .question-pre {
+            white-space: pre-line;
+            line-height: 1.75;
+        }
+
+        /* Smooth Drawer Transition */
+        .drawer-backdrop {
+            transition: opacity 0.25s ease;
+        }
+        .drawer-panel {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Custom Scrollbar for Drawer */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-transparent" oncontextmenu="return false;" ondragstart="return false;" onselectstart="return false;">
+
+    <!-- Protection Warning Toast -->
+    <div id="protectionToast" class="fixed top-4 right-4 z-50 hidden bg-slate-900 text-white text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg border border-slate-700 flex items-center gap-2 transition-opacity duration-300">
+        <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+        </svg>
+        <span>Content protection active: Copying text is disabled.</span>
+    </div>
+
+    <!-- Top Academic Header -->
+    <header class="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white shadow-md border-b border-blue-800/60">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-900/70 border border-blue-700/60 text-amber-300 text-xs font-semibold tracking-wider uppercase mb-2">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"></path>
+                </svg>
+                Civil Services Examination Portal &bull; தமிழ் வழி
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+                ALFA IAS ACADEMY
+            </h1>
+            <p class="mt-1 text-sm sm:text-base font-medium text-blue-200">
+                Multiple Choice Questions Self-Evaluation Test
+            </p>
+            <div class="mt-3 inline-block bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-1.5 rounded-lg shadow-sm tracking-wide">
+                General Knowledge [Code-25ALFAGK001T QUIZ]
+            </div>
+        </div>
+    </header>
+
+    <!-- Sticky Control & Progress Toolbar -->
+    <div class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Question Counter & Progress -->
+            <div class="flex items-center gap-3 sm:gap-5">
+                <div class="flex items-center gap-2">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">கேள்வி / Q.No</span>
+                    <span id="questionIndicator" class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-900 font-bold text-sm border border-blue-200">
+                        1 / 100
+                    </span>
+                </div>
+
+                <!-- Live Score Pill -->
+                <div class="hidden sm:flex items-center gap-3 text-xs font-semibold">
+                    <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">
+                        சரி (Correct): <span id="correctCount">0</span>
+                    </span>
+                    <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700 border border-rose-200">
+                        தவறு (Wrong): <span id="wrongCount">0</span>
+                    </span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200">
+                        Attempted: <span id="attemptedCount">0</span>/100
+                    </span>
+                </div>
+            </div>
+
+            <!-- Action Buttons: Scorecard & Quick Jump -->
+            <div class="flex items-center gap-2">
+                <button id="openScorecardBtn" type="button" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 transition flex items-center gap-1.5 cursor-pointer">
+                    <svg class="w-4 h-4 text-blue-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                    </svg>
+                    <span>Scorecard</span>
+                </button>
+
+                <button id="openQuickJumpBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-blue-900 hover:bg-blue-800 shadow-sm transition flex items-center gap-1.5 cursor-pointer">
+                    <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
+                    </svg>
+                    <span>Quick Jump</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Thin Progress Bar -->
+        <div class="w-full bg-slate-200 h-1">
+            <div id="progressBar" class="bg-blue-800 h-1 transition-all duration-300" style="width: 1%;"></div>
+        </div>
+    </div>
+
+    <!-- Main Question Card Container -->
+    <main class="flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 flex flex-col justify-center">
+        <div class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden flex flex-col">
+            
+            <!-- Question Header Meta -->
+            <div class="bg-slate-50 px-5 sm:px-8 py-3.5 border-b border-slate-200 flex items-center justify-between">
+                <span id="questionBadge" class="text-xs sm:text-sm font-bold text-blue-900 tracking-wide">
+                    கேள்வி எண் 1 (Question No. 1)
+                </span>
+                <span id="sectionTag" class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-700">
+                    பொது அறிவு
+                </span>
+            </div>
+
+            <!-- Question Body -->
+            <div class="p-5 sm:p-8 flex-grow">
+                <!-- Question Text -->
+                <div id="questionText" class="question-pre text-base sm:text-lg font-semibold text-slate-900 mb-6">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Four Options with Checkboxes -->
+                <div id="optionsContainer" class="space-y-3">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Hidden Correct Answer Box (Revealed once an option is clicked) -->
+                <div id="answerRevealBox" class="hidden mt-6 p-4 sm:p-5 rounded-xl border transition-all duration-200">
+                    <div class="flex items-start gap-3">
+                        <div id="answerStatusIcon" class="mt-0.5 shrink-0"></div>
+                        <div class="flex-grow">
+                            <p id="answerFeedbackTitle" class="text-sm sm:text-base font-bold"></p>
+                            <p id="correctAnswerDetail" class="mt-1 text-sm sm:text-base font-semibold text-slate-800"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Navigation Footer: Previous (Bottom Left) & Next (Bottom Right) -->
+            <div class="bg-slate-50 px-5 sm:px-8 py-4 border-t border-slate-200 flex items-center justify-between gap-4">
+                <button id="prevBtn" type="button" class="px-5 py-2.5 rounded-xl font-semibold text-sm sm:text-base bg-white text-slate-800 border border-slate-300 hover:bg-slate-100 disabled:opacity-40 disabled:pointer-events-none shadow-sm transition flex items-center gap-2 cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                    <span>Previous</span>
+                </button>
+
+                <span class="text-xs text-slate-500 hidden sm:inline font-medium">
+                    பதிலைக் காண ஏதேனும் ஒரு விருப்பத்தைத் தேர்ந்தெடுக்கவும்
+                </span>
+
+                <button id="nextBtn" type="button" class="px-6 py-2.5 rounded-xl font-semibold text-sm sm:text-base bg-blue-900 text-white hover:bg-blue-800 shadow-sm transition flex items-center gap-2 cursor-pointer">
+                    <span id="nextBtnText">Next</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500">
+        <div class="max-w-5xl mx-auto px-4">
+            &copy; ALFA IAS ACADEMY &bull; General Knowledge [Code-25ALFAGK001T QUIZ] &bull; Self-Evaluation Portal
+        </div>
+    </footer>
+
+    <!-- Quick Jump Modal Drawer -->
+    <div id="quickJumpDrawer" class="fixed inset-0 z-50 hidden" aria-modal="true" role="dialog">
+        <!-- Backdrop -->
+        <div id="drawerBackdrop" class="drawer-backdrop fixed inset-0 bg-slate-900/60 backdrop-blur-xs opacity-0"></div>
+        
+        <!-- Slide-Over Panel -->
+        <div id="drawerPanel" class="drawer-panel fixed inset-y-0 right-0 max-w-md w-full bg-white shadow-2xl border-l border-slate-200 flex flex-col translate-x-full">
+            <!-- Drawer Header -->
+            <div class="px-5 py-4 bg-slate-900 text-white flex items-center justify-between">
+                <div>
+                    <h2 class="text-base sm:text-lg font-bold">Quick Jump Navigation</h2>
+                    <p class="text-xs text-slate-300">கேள்வி எண்ணை (1–100) தேர்ந்தெடுத்து உடனடியாகச் செல்லவும்</p>
+                </div>
+                <button id="closeQuickJumpBtn" type="button" class="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition cursor-pointer" aria-label="Close Quick Jump">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Legend -->
+            <div class="px-5 py-3 bg-slate-50 border-b border-slate-200 grid grid-cols-2 gap-2 text-xs font-medium text-slate-700">
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded bg-blue-900 ring-2 ring-amber-400 inline-block"></span>
+                    <span>தற்போதைய கேள்வி (Current)</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded bg-emerald-600 inline-block"></span>
+                    <span>சரியான பதில் (Correct)</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded bg-rose-600 inline-block"></span>
+                    <span>தவறான பதில் (Wrong)</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded bg-white border border-slate-300 inline-block"></span>
+                    <span>பதிலளிக்காதவை (Unanswered)</span>
+                </div>
+            </div>
+
+            <!-- 1-100 Grid -->
+            <div class="p-5 overflow-y-auto flex-grow">
+                <div id="quickJumpGrid" class="grid grid-cols-5 sm:grid-cols-6 gap-2">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Drawer Footer -->
+            <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs text-slate-600">
+                <span id="drawerSummaryText">Attempted: 0 of 100</span>
+                <button id="closeDrawerFooterBtn" type="button" class="px-4 py-1.5 rounded-lg bg-slate-800 text-white font-semibold hover:bg-slate-700 transition cursor-pointer">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scorecard Summary Modal -->
+    <div id="scorecardModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div id="scorecardBackdrop" class="fixed inset-0 bg-slate-900/65 backdrop-blur-xs"></div>
+        <div class="relative bg-white rounded-2xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden z-10">
+            <div class="bg-gradient-to-r from-slate-900 to-blue-950 px-6 py-4 text-white flex items-center justify-between">
+                <div>
+                    <h3 class="text-lg font-bold">சுயமதிப்பீட்டு மதிப்பெண் (Scorecard)</h3>
+                    <p class="text-xs text-blue-200">ALFA IAS ACADEMY &bull; Code-25ALFAGK001T</p>
+                </div>
+                <button id="closeScorecardBtn" type="button" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 cursor-pointer">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-6 space-y-4">
+                <div class="grid grid-cols-2 gap-3 text-center">
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="text-xs font-semibold text-slate-500">மொத்த கேள்விகள்</div>
+                        <div class="text-2xl font-extrabold text-slate-900 mt-1">100</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200">
+                        <div class="text-xs font-semibold text-blue-700">பதிலளித்தவை</div>
+                        <div id="modalAttempted" class="text-2xl font-extrabold text-blue-900 mt-1">0</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">
+                        <div class="text-xs font-semibold text-emerald-700">சரியானவை (Correct)</div>
+                        <div id="modalCorrect" class="text-2xl font-extrabold text-emerald-700 mt-1">0</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-200">
+                        <div class="text-xs font-semibold text-rose-700">தவறானவை (Wrong)</div>
+                        <div id="modalWrong" class="text-2xl font-extrabold text-rose-700 mt-1">0</div>
+                    </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-between">
+                    <span class="text-sm font-bold text-amber-900">துல்லிய விகிதம் (Accuracy)</span>
+                    <span id="modalAccuracy" class="text-lg font-extrabold text-amber-900">0%</span>
+                </div>
+
+                <div class="flex items-center justify-between gap-3 pt-2">
+                    <button id="resetQuizBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-rose-700 bg-rose-50 hover:bg-rose-100 border border-rose-200 transition cursor-pointer">
+                        Reset All Answers
+                    </button>
+                    <button id="closeScorecardFooterBtn" type="button" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-blue-900 hover:bg-blue-800 transition cursor-pointer">
+                        Continue Test
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * Complete 100-Question Dataset in Tamil for ALFA IAS ACADEMY
+         * General Knowledge [Code-25ALFAGK001T QUIZ]
+         */
+        const quizQuestions = [
+            {
+                id: 1,
+                category: "இந்திய வரலாறு",
+                question: "1. பம்பாயில் சேவா சதனை நிறுவியவர் யார்?",
+                options: {
+                    A: "பஹாராம்ஜி மலபாரி",
+                    B: "சிவன் நரேன் அக்னிஹோத்ரி",
+                    C: "ஆர். ஜி. பண்டார்கர்",
+                    D: "பி. கே. ஜெயகர்"
+                },
+                answer: "A"
+            },
+            {
+                id: 2,
+                category: "இந்திய வரலாறு",
+                question: "2. சிந்து மாகாணத்தின் பிரிட்டிஷ் குடியிருப்பாளராக சர் சார்லஸ் நேப்பியர் யாரை மாற்றினார்?",
+                options: {
+                    A: "அலெக்சாண்டர் பர்னியர்",
+                    B: "ஜேம்ஸ் உட்ரம்",
+                    C: "சர் ஜான் கர்னே",
+                    D: "சர் ஐர் கூட்"
+                },
+                answer: "B"
+            },
+            {
+                id: 3,
+                category: "இந்திய வரலாறு",
+                question: "3. கிழக்கிந்திய கம்பெனி எப்போது பாராளுமன்றக் கட்டுப்பாட்டின் கீழ் கொண்டுவரப்பட்டது?",
+                options: {
+                    A: "1773",
+                    B: "1784",
+                    C: "1793",
+                    D: "மேற்கூறியவை எதுவும் இல்லை"
+                },
+                answer: "A"
+            },
+            {
+                id: 4,
+                category: "இந்திய வரலாறு",
+                question: "4. பின்வரும் எந்தச் சட்டம் 'கட்டுப்பாட்டு வாரியத்தை' உருவாக்கியது?",
+                options: {
+                    A: "ஒழுங்குமுறைச் சட்டம், 1773",
+                    B: "பிட்ஸின் இந்தியா சட்டம், 1784",
+                    C: "1813 ஆம் ஆண்டு சட்டம்",
+                    D: "1833 ஆம் ஆண்டு சட்டம்"
+                },
+                answer: "B"
+            },
+            {
+                id: 5,
+                category: "இந்திய வரலாறு",
+                question: "5. 1857 ஆம் ஆண்டு இயக்கத்தின் தன்மை பற்றி \"இது முதல் போரோ, தேசிய போரோ, சுதந்திரப் போரோ அல்ல\" என்று பின்வரும் வரலாற்றாசிரியர்களில் யார் எழுதியுள்ளனர்?",
+                options: {
+                    A: "T. R. Holmes",
+                    B: "R. C. Majumdar",
+                    C: "S. B. Chaudhuri",
+                    D: "G. B. Mallison"
+                },
+                answer: "B"
+            },
+            {
+                id: 6,
+                category: "இந்திய வரலாறு",
+                question: "6. பின்வரும் இணைகளில் எது சரியாகப் பொருந்தவில்லை?",
+                options: {
+                    A: "ஜான்சி — லட்சுமி பாய்",
+                    B: "குவாலியர் — தாத்யா டோப்",
+                    C: "கான்பூர் — நானா சாஹேப்",
+                    D: "அலகாபாத் — குன்வர் சிங்"
+                },
+                answer: "D"
+            },
+            {
+                id: 7,
+                category: "இந்திய வரலாறு",
+                question: "7. 1857 இயக்கத்தின் அதிகாரப்பூர்வ வரலாற்றாசிரியர்—",
+                options: {
+                    A: "எஸ். என். சென்",
+                    B: "ஆர். சி. மஜும்தார்",
+                    C: "தாராசந்த்",
+                    D: "வி. டி. சாவர்க்கர்"
+                },
+                answer: "A"
+            },
+            {
+                id: 8,
+                category: "இந்திய வரலாறு",
+                question: "8. 1852-இல் தக்காண சங்கத்தை (Deccan Association) நிறுவியவர் யார் ?",
+                options: {
+                    A: "ராஜா ராதாகாந்த் தேவ்",
+                    B: "கோபால் ஹரி தேஷ்முக்",
+                    C: "சி. ஒய். முதலியார்",
+                    D: "ஜம்ஷெட்ஜி ஜிஜிபாய்"
+                },
+                answer: "D"
+            },
+            {
+                id: 9,
+                category: "இந்திய வரலாறு",
+                question: "9. 1882 இல் இந்திய கல்வி ஆணையத்திற்குத் தலைமை தாங்கியவர் யார்?",
+                options: {
+                    A: "மெக்காலே",
+                    B: "சாட்லர்",
+                    C: "W. W. ஹண்டர்",
+                    D: "மேற்கூறியவை எதுவும் இல்லை"
+                },
+                answer: "C"
+            },
+            {
+                id: 10,
+                category: "இந்திய வரலாறு",
+                question: "10. தவறான இணையை கண்டறிக.",
+                options: {
+                    A: "சந்தால்ஸ் - ஜார்கண்ட்",
+                    B: "கோல் பழங்குடியினர் - ஜார்கண்ட் மற்றும் WB",
+                    C: "சுவார் பழங்குடியினர் -- மேற்கு வங்காளம்",
+                    D: "பஹாரியா பழங்குடியினர் -- ராஜஸ்தான்"
+                },
+                answer: "B"
+            },
+            {
+                id: 11,
+                category: "இந்திய வரலாறு",
+                question: "11. பட்டியல்-I ஐ பட்டியல்-II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைப் பயன்படுத்தி சரியான பதிலைத் தேர்ந்தெடுக்கவும்—\n\nபட்டியல்-I\n(A) லட்சுமி பாய்\n(B) தாத்யா டோப்\n(C) நானா சாஹேப்\n(D) பகதூர் ஷா\n\nபட்டியல்-II\n1. ரங்கூனுக்கு நாடு கடத்தப்பட்டார்\n2. நேபாளத்திற்கு தப்பிச் சென்றார்\n3. பிடிக்கப்பட்டு தூக்கிலிடப்பட்டார்\n4. போரில் கொல்லப்பட்டார்\n\nகுறியீடுகள் : — (A) (B) (C) (D)",
+                options: {
+                    A: "4 3 2 1",
+                    B: "2 4 3 1",
+                    C: "1 2 3 4",
+                    D: "4 2 3 1"
+                },
+                answer: "A"
+            },
+            {
+                id: 12,
+                category: "இந்திய வரலாறு",
+                question: "12. பின்வரும் இணைகளில் எது சரியாகப் பொருந்துகிறது?\n1. பிரம்ம சமாஜ் - சுவாமி பிரம்மானந்த்\n2. தேவ சமாஜ் - சுவாமி சத்யானந்த் அக்னிஹோத்ரி\n3. ஆர்ய சமாஜ் - சுவாமி தயானந்த்\n4. ராம கிருஷ்ண மிஷன் - சுவாமி ராமகிருஷ்ண பரமஹம்சர்\n\nகீழே கொடுக்கப்பட்டுள்ள குறியீடுகளிலிருந்து சரியான பதிலைத் தேர்வுசெய்க—",
+                options: {
+                    A: "1 மற்றும் 2",
+                    B: "2 மற்றும் 3",
+                    C: "3 மற்றும் 4",
+                    D: "1 மற்றும் 4"
+                },
+                answer: "B"
+            },
+            {
+                id: 13,
+                category: "இந்திய வரலாறு",
+                question: "13. சதி நடைமுறையை ஒழிப்பதற்கு எதிராக பின்வரும் எந்த பத்திரிகை கடுமையான பிரச்சாரத்தை நடத்தியது?",
+                options: {
+                    A: "சம்பத் கௌமதி",
+                    B: "பங்கதூத்",
+                    C: "சமாச்சார் தர்பன்",
+                    D: "சமாச்சார் சந்திரிகா"
+                },
+                answer: "A"
+            },
+            {
+                id: 14,
+                category: "இந்திய வரலாறு",
+                question: "14. வெள்ளையனே வெளியேறு இயக்கத்தின் போது பின்வரும் எந்த இடத்தில் 'ஜாதிய சர்க்கார்' என்ற இணையான அரசாங்கம் அமைக்கப்பட்டது?",
+                options: {
+                    A: "சதாரா",
+                    B: "தமலுக்",
+                    C: "பல்லியா",
+                    D: "மேற்கூறியவற்றில் எதுவுமில்லை"
+                },
+                answer: "B"
+            },
+            {
+                id: 15,
+                category: "இந்திய வரலாறு",
+                question: "15. சுபாஷ் சந்திர போஸ் பதவி விலகிய பிறகு இந்திய தேசிய காங்கிரஸின் தலைவராக யார் தேர்ந்தெடுக்கப்பட்டார்?",
+                options: {
+                    A: "டாக்டர் ராஜேந்திர பிரசாத்",
+                    B: "பட்டாபி சீதாராமையா",
+                    C: "சரோஜினி நாயுடு",
+                    D: "மௌலானா அபுல் கலாம் ஆசாத்"
+                },
+                answer: "A"
+            },
+            {
+                id: 16,
+                category: "இந்திய வரலாறு",
+                question: "16. இந்தியப் பிரிவினைக்கு எதிராக ஜூலை 3, 1947 அன்று 'கருப்பு தினம்' அனுசரித்த கட்சி—",
+                options: {
+                    A: "இந்திய தேசிய காங்கிரஸ்",
+                    B: "ஃபார்வர்டு பிளாக்",
+                    C: "இந்து மகாசபா",
+                    D: "இந்திய கம்யூனிஸ்ட் கட்சி"
+                },
+                answer: "C"
+            },
+            {
+                id: 17,
+                category: "இந்திய வரலாறு",
+                question: "17. வன்முறைப் புரட்சியின் பாதையைப் போற்றி பிரிட்டிஷ் அரசாங்கத்தால் தடைசெய்யப்பட்ட 'பதேர் டாபி' என்ற நாவலின் ஆசிரியர் யார்?",
+                options: {
+                    A: "பிரேம்சந்த்",
+                    B: "ஷரத்சந்திர சட்டர்ஜி",
+                    C: "பங்கிம்சந்திர சட்டர்ஜி",
+                    D: "அஜய் கோஷ்"
+                },
+                answer: "B"
+            },
+            {
+                id: 18,
+                category: "இந்திய வரலாறு",
+                question: "18. 'மேன் இன் இந்தியா' செய்தித்தாளின் ஆசிரியர்—",
+                options: {
+                    A: "சுர்ஜித் சந்திர சின்ஹா",
+                    B: "அசோக் குமார் சர்க்கார்",
+                    C: "ராம் கோபால் மகேஸ்வரி",
+                    D: "ஷிவ் பிரசாத் குப்தா"
+                },
+                answer: "A"
+            },
+            {
+                id: 19,
+                category: "இந்திய வரலாறு",
+                question: "19. \"சாஹித் பகத் சிங்: தஸ்தவேஜோ கே ஐனே மெய்ன்\" என்ற நாவலின் ஆசிரியர் யார்?",
+                options: {
+                    A: "இர்ஃபான் ஹபீப்",
+                    B: "மாலவிந்தர் ஜித் சிங்",
+                    C: "சாமன் லால்",
+                    D: "அமலேஷ் திரிபாதி"
+                },
+                answer: "C"
+            },
+            {
+                id: 20,
+                category: "இந்திய வரலாறு",
+                question: "20. பின்வரும் எழுத்தாளர்களில் யார் 'பொருளாதார தேசியவாதத்துடன்' தொடர்புடையவர் அல்ல?",
+                options: {
+                    A: "ஆர். சி. தத்",
+                    B: "ஜி. வி. ஜோஷி",
+                    C: "தாதாபாய் நௌரோஜி",
+                    D: "அன்னி பெசன்ட்"
+                },
+                answer: "D"
+            },
+            {
+                id: 21,
+                category: "பொது அறிவியல்",
+                question: "21. புவியியலில் கடந்த கால தாவர ஆய்வுகளைக் கையாளும் பிரிவு—",
+                options: {
+                    A: "டெரிடாலஜி",
+                    B: "பழங்கால தாவரவியல்",
+                    C: "நரம்பியல்",
+                    D: "தொல்லியல்"
+                },
+                answer: "B"
+            },
+            {
+                id: 22,
+                category: "பொது அறிவியல்",
+                question: "22. பீர்பால் சாஹ்னி பழங்கால தாவரவியல் நிறுவனம் அமைந்துள்ள இடம் —",
+                options: {
+                    A: "அலகாபாத்",
+                    B: "டெல்லி",
+                    C: "மும்பை",
+                    D: "லக்னோ"
+                },
+                answer: "D"
+            },
+            {
+                id: 23,
+                category: "பொது அறிவியல்",
+                question: "23. தாவரங்களில், மிகப்பெரிய முட்டை எதில் காணப்படுவது ?",
+                options: {
+                    A: "சைக்காஸ்",
+                    B: "சீக்வோயா",
+                    C: "பைனஸ்",
+                    D: "செலகினெல்லா"
+                },
+                answer: "A"
+            },
+            {
+                id: 24,
+                category: "பொது அறிவியல்",
+                question: "24. பின்வருவனவற்றில் கூட்டுவாழ்வின் உதாரணம் எது?",
+                options: {
+                    A: "யூட்ரிகுலேரியா",
+                    B: "அகாரிகஸ்",
+                    C: "லைகன்",
+                    D: "மாம்பழம்"
+                },
+                answer: "C"
+            },
+            {
+                id: 25,
+                category: "பொது அறிவியல்",
+                question: "25. பின்வரும் டெரிடோபைட்டுகளில் எது 'குதிரை வால்' என்று அழைக்கப்படுகிறது?",
+                options: {
+                    A: "ரைனியா",
+                    B: "செலகினெல்லா",
+                    C: "ஈக்விசெட்டம்",
+                    D: "இவற்றில் எதுவுமில்லை"
+                },
+                answer: "C"
+            },
+            {
+                id: 26,
+                category: "பொது அறிவியல்",
+                question: "26. மார்சிலியா என்பது a—",
+                options: {
+                    A: "ஹோமோஸ்போரிக் டெரிடோஃபைட்",
+                    B: "ஹெட்டெரோஸ்போரிக் டெரிடோஃபைட்",
+                    C: "ஸ்போரிக் அல்லாத டெரிடோஃபைட்",
+                    D: "விதைக்கப்பட்ட டெரிடோஃபைட்"
+                },
+                answer: "B"
+            },
+            {
+                id: 27,
+                category: "பொது அறிவியல்",
+                question: "27. இரண்டு வகையான வித்துகளைத் தாங்கும் ஒரு தாவரம் எவ்வாறு அழைக்கப்படும் ?",
+                options: {
+                    A: "ஹெட்டெரோஸ்போரி",
+                    B: "விதை பழக்கம்",
+                    C: "ஹோமோஸ்போரி",
+                    D: "இவை அனைத்தும்"
+                },
+                answer: "A"
+            },
+            {
+                id: 28,
+                category: "பொது அறிவியல்",
+                question: "28. பைனஸில் இது மட்டும் காணப்படும்",
+                options: {
+                    A: "ஆண் கூம்பு",
+                    B: "பெண் கூம்பு",
+                    C: "ஆண் மற்றும் பெண் கூம்புகள்",
+                    D: "இவை அனைத்தும்"
+                },
+                answer: "D"
+            },
+            {
+                id: 29,
+                category: "பொது அறிவியல்",
+                question: "29. சைக்காஸின் கருவில் காணப்படும் கோட்டிலிடன்களின் எண்ணிக்கை—",
+                options: {
+                    A: "4",
+                    B: "2",
+                    C: "3",
+                    D: "1"
+                },
+                answer: "B"
+            },
+            {
+                id: 30,
+                category: "பொது அறிவியல்",
+                question: "30. பிரையோபைட்டுகள்—",
+                options: {
+                    A: "நீர்வாழ் உயிரினங்கள்",
+                    B: "நிலப்பரப்பு",
+                    C: "நீர்நில வாழ்வனம்",
+                    D: "இவற்றில் எதுவுமில்லை"
+                },
+                answer: "C"
+            },
+            {
+                id: 31,
+                category: "பொது அறிவியல்",
+                question: "31. எதில் ஸ்போரோஃபைட் கேமிட்டோபைட்டைச் சார்ந்துள்ளது—",
+                options: {
+                    A: "ஆல்கா",
+                    B: "ஸ்டெரிடோஃபைட்டா",
+                    C: "பூஞ்சை",
+                    D: "பிரையோஃபைட்டா"
+                },
+                answer: "D"
+            },
+            {
+                id: 32,
+                category: "பொது அறிவியல்",
+                question: "32. பிரையோஃபைட்டாவின் கேமிட்டோபைடிக் கட்டத்தில் கடைசி செல்—",
+                options: {
+                    A: "கேமிட்",
+                    B: "ஸ்போர்",
+                    C: "எலேட்டர்",
+                    D: "ஜிகோட்"
+                },
+                answer: "A"
+            },
+            {
+                id: 33,
+                category: "பொது அறிவியல்",
+                question: "33. ஃபுனாரியாவில், காலிப்ட்ராவை உருவாக்குவது —",
+                options: {
+                    A: "ஆந்தெரிடியம்",
+                    B: "கொலுமெல்லா",
+                    C: "காப்ஸ்யூல்",
+                    D: "ஆர்க்கிகோனியம்"
+                },
+                answer: "D"
+            },
+            {
+                id: 34,
+                category: "பொது அறிவியல்",
+                question: "34. ஒரு பிரையோஃபைட் டெரிடோஃபைட்டிலிருந்து எதனால் வேறுபடுகிறது—",
+                options: {
+                    A: "ஆர்க்கிகோனியா",
+                    B: "வாஸ்குலர் திசுக்களின் பற்றாக்குறை",
+                    C: "சுயாதீன கேமிட்டோபைட்",
+                    D: "இவற்றில் எதுவுமில்லை"
+                },
+                answer: "B"
+            },
+            {
+                id: 35,
+                category: "பொது அறிவியல்",
+                question: "35. அமில மழையில் உள்ள முக்கியமான கலவை —",
+                options: {
+                    A: "சல்பூரிக் அமிலம் மற்றும் நைட்ரிக் அமிலம்",
+                    B: "ஹெக்ஸேன் மற்றும் மீத்தேன்",
+                    C: "அசிட்டிக் அமிலம் மற்றும் புரோமின்",
+                    D: "அஸ்கார்பிக் அமிலம் மற்றும் சிட்ரிக் அமிலம்"
+                },
+                answer: "A"
+            },
+            {
+                id: 36,
+                category: "பொது அறிவியல்",
+                question: "36. ரைபோசோம்கள் எதற்கான இருப்பிடம்",
+                options: {
+                    A: "புரத தொகுப்பு",
+                    B: "ஒளிச்சேர்க்கை",
+                    C: "கொழுப்பு தொகுப்பு",
+                    D: "சுவாசம்"
+                },
+                answer: "A"
+            },
+            {
+                id: 37,
+                category: "பொது அறிவியல்",
+                question: "37. ஆற்றலின் பிரமிடு—",
+                options: {
+                    A: "எப்போதும் தலைகீழாக இருக்கும்",
+                    B: "எப்போதும் நேராக இருக்கும்",
+                    C: "சில நேரங்களில் தலைகீழாகவும் சில நேரங்களில் நேராகவும் இருக்கும்",
+                    D: "இவற்றில் எதுவுமில்லை"
+                },
+                answer: "B"
+            },
+            {
+                id: 38,
+                category: "பொது அறிவியல்",
+                question: "38. ATP என்பது—",
+                options: {
+                    A: "ஆக்சிஜனேற்றத்தை ஏற்படுத்தும் ஒரு நொதி",
+                    B: "ஒரு ஹார்மோன்",
+                    C: "அதிக ஆற்றல் பாஸ்பேட் பிணைப்பைக் கொண்ட ஒரு மூலக்கூறு",
+                    D: "ஒரு புரதம்"
+                },
+                answer: "C"
+            },
+            {
+                id: 39,
+                category: "பொது அறிவியல்",
+                question: "39. பின்வருவனவற்றில் எது புரோகாரியோடிக் செல்லின் அம்சம் அல்ல?",
+                options: {
+                    A: "அணுக்கரு சவ்வு மற்றும் கரு இல்லாதது",
+                    B: "செல் உறுப்புகள் இல்லாதது",
+                    C: "மரபணு பொருள் இல்லாதது",
+                    D: "குரோமோசோமில் ஹிஸ்டோன் புரதம் இல்லாதது"
+                },
+                answer: "C"
+            },
+            {
+                id: 40,
+                category: "பொது அறிவியல்",
+                question: "40. பின்வருவனவற்றில் எது மிகவும் ஆபத்தான கதிரியக்க மாசுபடுத்தி?",
+                options: {
+                    A: "பாஸ்பரஸ்-32",
+                    B: "சல்பர்-35",
+                    C: "ஸ்ட்ரோண்டியம்-90",
+                    D: "கால்சியம்-40"
+                },
+                answer: "C"
+            },
+            {
+                id: 41,
+                category: "கணிதத் திறன்",
+                question: "41. ஒரு குழாய் மற்றொரு குழாயை விட மூன்று மடங்கு வேகமாக ஒரு தொட்டியை நிரப்ப முடியும். இரண்டு குழாய்களும் சேர்ந்து 36 நிமிடங்களில் தொட்டியை நிரப்ப முடிந்தால், மெதுவான குழாய் மட்டும் தொட்டியை நிரப்பும் நேரம்",
+                options: {
+                    A: "81 நிமிடங்கள்",
+                    B: "108 நிமிடங்கள்",
+                    C: "144 நிமிடங்கள்",
+                    D: "192 நிமிடங்கள்"
+                },
+                answer: "C"
+            },
+            {
+                id: 42,
+                category: "கணிதத் திறன்",
+                question: "42. ஒரு நபர் 600 மீட்டர் நீளமுள்ள தெருவை 5 நிமிடங்களில் கடக்கிறார். அவரது வேகம் மணிக்கு கி.மீ.யில் என்ன?",
+                options: {
+                    A: "3.6",
+                    B: "7.2",
+                    C: "8.4",
+                    D: "10"
+                },
+                answer: "B"
+            },
+            {
+                id: 43,
+                category: "கணிதத் திறன்",
+                question: "43. ஒரு எக்ஸ்பிரஸ் ரயில் சராசரியாக மணிக்கு 100 கி.மீ வேகத்தில் பயணித்து ஒவ்வொரு 75 கி.மீ.க்கும் பிறகு மூன்று நிமிடங்கள் நின்றது. தொடக்க இடத்திலிருந்து 600 கி.மீ. இலக்கை அடைய எவ்வளவு நேரம் ஆகும் ?",
+                options: {
+                    A: "6 மணி நேரம் 21 நிமிடங்கள்",
+                    B: "6 மணி நேரம் 24 நிமிடங்கள்",
+                    C: "6 மணி நேரம் 27 நிமிடங்கள்",
+                    D: "6 மணி நேரம் 30 நிமிடங்கள்"
+                },
+                answer: "A"
+            },
+            {
+                id: 44,
+                category: "கணிதத் திறன்",
+                question: "44. 240 மீட்டர் நீளமுள்ள ஒரு ரயில் ஒரு கம்பத்தை 24 வினாடிகளில் கடந்தது. 650 மீட்டர் நீளமுள்ள ஒரு நடைமேடையைக் கடக்க எவ்வளவு நேரம் ஆகும்?",
+                options: {
+                    A: "65 வினாடிகள்",
+                    B: "89 வினாடிகள்",
+                    C: "100 வினாடிகள்",
+                    D: "150 வினாடிகள்"
+                },
+                answer: "B"
+            },
+            {
+                id: 45,
+                category: "கணிதத் திறன்",
+                question: "45. ஒரு நபர் ஆற்றின் நீரோட்ட திசையில் படகில் செல்ல எடுத்துக் கொள்ளும் நேரத்தைப்போல எதிர் திசையில் படகில் செல்ல இரண்டு மடங்கு நேரம் எடுத்துக்கொள்கிறான். எனில் ஆற்றின் நீர் ஓடாமல் இருக்கும் போது உள்ள படகின் வேகத்திற்கும் ஓடுகின்ற ஆற்றின் வேகத்திற்கும் இடையிலான விகிதம் :",
+                options: {
+                    A: "2 : 1",
+                    B: "3 : 1",
+                    C: "3 : 2",
+                    D: "4 : 3"
+                },
+                answer: "B"
+            },
+            {
+                id: 46,
+                category: "கணிதத் திறன்",
+                question: "46. ஒரு படகு ஒரு குறிப்பிட்ட தூரத்தை 1 மணி நேரத்தில் கீழ்நோக்கி கடக்கும், அதே நேரத்தில் அது 1 ½ மணி நேரத்தில் திரும்பி வரும். ஆற்றின் வேகம் மணிக்கு 3 கிமீ என்றால், ஓடாமல் நிற்கும் ஆற்றின் நீரில் படகின் வேகம் என்ன?",
+                options: {
+                    A: "மணிக்கு 12 கிமீ",
+                    B: "மணிக்கு 13 கிமீ",
+                    C: "மணிக்கு 14 கிமீ",
+                    D: "மணிக்கு 15 கிமீ"
+                },
+                answer: "D"
+            },
+            {
+                id: 47,
+                category: "கணிதத் திறன்",
+                question: "47. லிட்டருக்கு ரூ.8 மதிப்புள்ள கலவையைப் பெற, லிட்டருக்கு ரூ.12 விலையுள்ள பாலுடன் தண்ணீரை எந்த விகிதத்தில் கலக்க வேண்டும்?",
+                options: {
+                    A: "1 : 2",
+                    B: "2 : 1",
+                    C: "2 : 3",
+                    D: "3 : 2"
+                },
+                answer: "A"
+            },
+            {
+                id: 48,
+                category: "கணிதத் திறன்",
+                question: "48. ஒரு வணிகரிடம் 1000 கிலோ சர்க்கரை உள்ளது, அதில் ஒரு பகுதியை அவர் 8% லாபத்திற்கும் மீதமுள்ளதை 18% லாபத்திற்கும் விற்கிறார். அவர் மொத்தத்தில் 14% லாபம் பெறுகிறார். 18% லாபத்தில் விற்கப்பட்ட சர்க்கரையின் அளவு:",
+                options: {
+                    A: "400 கிலோ",
+                    B: "560 கிலோ",
+                    C: "600 கிலோ",
+                    D: "640 கிலோ"
+                },
+                answer: "C"
+            },
+            {
+                id: 49,
+                category: "கணிதத் திறன்",
+                question: "49. ஒரு தொகைக்கு 5 ஆண்டுகளில் ஆண்டுக்கு 9% என்ற விகிதத்தில் மொத்த சாதாரண வட்டி ரூ.4016.25 கிடைத்தது. எனில் மூலதனத் தொகை என்ன?",
+                options: {
+                    A: "ரூ.4462.50",
+                    B: "ரூ.8032.50",
+                    C: "ரூ.8900.00",
+                    D: "ரூ.8925.00"
+                },
+                answer: "D"
+            },
+            {
+                id: 50,
+                category: "கணிதத் திறன்",
+                question: "50. ஒரு தொகையானது சாதாரண வட்டியில் 3 ஆண்டுகளில் ரூ.815 ஆகவும், 4 ஆண்டுகளில் ரூ.854 ஆகவும் மாறுகிறது. எனில் மூலதனத் தொகை :",
+                options: {
+                    A: "ரூ.650",
+                    B: "ரூ.690",
+                    C: "ரூ.698",
+                    D: "ரூ.700"
+                },
+                answer: "C"
+            },
+            {
+                id: 51,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "51. இந்திய அரசியலமைப்பின் எந்தப் பிரிவு ஜனாதிபதித் தேர்தலைப் பற்றி விவாதிக்கிறது?",
+                options: {
+                    A: "பிரிவு 52",
+                    B: "பிரிவு 54",
+                    C: "பிரிவு 56",
+                    D: "பிரிவு 58"
+                },
+                answer: "B"
+            },
+            {
+                id: 52,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "52. 'அடிப்படைக் கடமைகள்' என்ற கருத்து எந்தத் திருத்தத்தின் மூலம் அரசியலமைப்பில் சேர்க்கப்பட்டது?",
+                options: {
+                    A: "42வது திருத்தம்",
+                    B: "44வது திருத்தம்",
+                    C: "61வது திருத்தம்",
+                    D: "73வது திருத்தம்"
+                },
+                answer: "A"
+            },
+            {
+                id: 53,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "53. இந்தியாவில் மாநில அரசின் தலைவர் யார்?",
+                options: {
+                    A: "பிரதமர்",
+                    B: "ஆளுநர்",
+                    C: "ஜனாதிபதி",
+                    D: "முதலமைச்சர்"
+                },
+                answer: "B"
+            },
+            {
+                id: 54,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "54. பின்வருவனவற்றில் எது அரசின் கொள்கையில் வழிகாட்டுதல் நெறிமுறைகளின் ஒரு பகுதியாக இல்லை?",
+                options: {
+                    A: "வேலை செய்யும் உரிமை",
+                    B: "கல்வி பெறும் உரிமை",
+                    C: "சொத்துரிமை",
+                    D: "சுகாதார உரிமை"
+                },
+                answer: "C"
+            },
+            {
+                id: 55,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "55. ராஜ்யசபா எத்தனை உறுப்பினர்களைக் கொண்டது?",
+                options: {
+                    A: "245",
+                    B: "250",
+                    C: "300",
+                    D: "330"
+                },
+                answer: "A"
+            },
+            {
+                id: 56,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "56. மக்களவைத் தேர்தலில் போட்டியிட குறைந்தபட்ச வயது என்ன?",
+                options: {
+                    A: "21 ஆண்டுகள்",
+                    B: "25 ஆண்டுகள்",
+                    C: "30 ஆண்டுகள்",
+                    D: "35 ஆண்டுகள்"
+                },
+                answer: "B"
+            },
+            {
+                id: 57,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "57. மாநிலங்களுக்குச் சட்டங்களை இயற்ற நாடாளுமன்றத்திற்கு அதிகாரம் அளிக்கும் அரசியலமைப்புச் சட்டப் பிரிவு எது?",
+                options: {
+                    A: "பிரிவு 245",
+                    B: "பிரிவு 246",
+                    C: "பிரிவு 247",
+                    D: "பிரிவு 248"
+                },
+                answer: "A"
+            },
+            {
+                id: 58,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "58. 'அரசியல் கட்சி' என்ற சொல் 1951 மக்கள் பிரதிநிதித்துவச் சட்டத்தின் எந்தப் பிரிவில் வரையறுக்கப்பட்டுள்ளது?",
+                options: {
+                    A: "பிரிவு 2",
+                    B: "பிரிவு 3",
+                    C: "பிரிவு 4",
+                    D: "பிரிவு 5"
+                },
+                answer: "A"
+            },
+            {
+                id: 59,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "59. பின்வருவனவற்றில் எது அரசியலமைப்பு சட்டத்தின் அடிப்படைக் கட்டமைப்பின் ஒரு பகுதியாக இல்லை?",
+                options: {
+                    A: "சட்டத்தின் ஆட்சி",
+                    B: "அடிப்படை உரிமைகள்",
+                    C: "இறையாண்மை",
+                    D: "வாக்களிக்கும் உரிமை"
+                },
+                answer: "D"
+            },
+            {
+                id: 60,
+                category: "இந்திய அரசியலமைப்பு",
+                question: "60. கீழே குறிப்பிட்டுள்ளவர்களில் யாருக்கு மக்களவையைக் கலைக்கும் அதிகாரம் உள்ளது?",
+                options: {
+                    A: "ஜனாதிபதி",
+                    B: "பிரதமர்",
+                    C: "மக்களவை சபாநாயகர்",
+                    D: "தலைமை நீதிபதி"
+                },
+                answer: "A"
+            },
+            {
+                id: 61,
+                category: "பொது அறிவு",
+                question: "61. இந்தியாவின் மொத்த உள்நாட்டு உற்பத்தியில் பல்வேறு துறைகளின் பங்களிப்பின் இறங்கு வரிசையில் எது சரியானது?",
+                options: {
+                    A: "முதன்மைத் துறை, இரண்டாம் நிலைத் துறை, மூன்றாம் நிலைத் துறை",
+                    B: "முதன்மைத் துறை, மூன்றாம் நிலைத் துறை, இரண்டாம் நிலைத் துறை",
+                    C: "இரண்டாம் நிலைத் துறை, மூன்றாம் நிலைத் துறை, முதன்மைத் துறை",
+                    D: "மூன்றாம் நிலைத் துறை, இரண்டாம் நிலைத் துறை, முதன்மைத் துறை"
+                },
+                answer: "D"
+            },
+            {
+                id: 62,
+                category: "பொது அறிவு",
+                question: "62. A மற்றும் B ஒரு வேலையை 10 நாட்களிலும், B மற்றும் C 15 நாட்களிலும், C மற்றும் A 18 நாட்களிலும் செய்ய முடியும். B மட்டும் எத்தனை நாட்களில் அந்தப் வேலையைச் செய்ய முடியும்?",
+                options: {
+                    A: "30 நாட்கள்",
+                    B: "20 நாட்கள்",
+                    C: "12 நாட்கள்",
+                    D: "18 நாட்கள்"
+                },
+                answer: "D"
+            },
+            {
+                id: 63,
+                category: "பொது அறிவு",
+                question: "63. ஒரு குறிப்பிட்ட குறியீட்டில் LABOUR என்பது KBAPTS என எழுதப்படுகிறது. அந்தக் குறியீட்டில் CANDID எவ்வாறு எழுதப்படுகிறது?",
+                options: {
+                    A: "DBOEJE",
+                    B: "BBMCHC",
+                    C: "DZOCJC",
+                    D: "BBMEHE"
+                },
+                answer: "D"
+            },
+            {
+                id: 64,
+                category: "பொது அறிவு",
+                question: "64. பின்வருவனவற்றைப் பொருத்தவும்:\n\nநாணயங்கள்\na) தினார்\nb) வான்\nc) பெசோ\nd) ரூபிள்\n\nநாடுகள்\n1) கொரியா\n2) ஈராக்\n3) ரஷ்யா\n4) பிலிப்பைன்ஸ்\n\nகுறியீடுகள்: a b c d",
+                options: {
+                    A: "1 2 3 4",
+                    B: "2 1 4 3",
+                    C: "1 4 3 2",
+                    D: "1 3 4 2"
+                },
+                answer: "B"
+            },
+            {
+                id: 65,
+                category: "பொது அறிவு",
+                question: "65. பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தவும்:\n\nபட்டியல் I நதி\na) ஹ்வாங் ஹோ\nb) நைஜர்\nc) வோல்கா\nd) மெக்கன்சி\n\nபட்டியல் II கலக்குமிடம்\n1) பியூஃபோர்ட் கடல்\n2) மஞ்சள் கடல்\n3) கினியா வளைகுடா\n4) காஸ்பியன் கடல்\n\nகுறியீடுகள்: a b c d",
+                options: {
+                    A: "2 1 3 4",
+                    B: "2 3 4 1",
+                    C: "1 3 2 4",
+                    D: "4 2 1 3"
+                },
+                answer: "B"
+            },
+            {
+                id: 66,
+                category: "பொது அறிவு",
+                question: "66. பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தவும்:\n\nபட்டியல் I\na) ஒற்றைக்கல் ரதங்கள்\nb) கைலாசநாதர் கோயில்\nc) விராட்டானேஸ்வரர் கோயில்\nd) பரசுராமேஸ்வரர் கோயில்\n\nபட்டியல் II\n1) திருத்தணி\n2) குடிமல்லம்\n3) காஞ்சிபுரம்\n4) மாமல்லபுரம்\n\nகுறியீடுகள்: a b c d",
+                options: {
+                    A: "4 3 1 2",
+                    B: "3 4 1 2",
+                    C: "1 3 2 4",
+                    D: "4 2 1 3"
+                },
+                answer: "A"
+            },
+            {
+                id: 67,
+                category: "பொது அறிவு",
+                question: "67. பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\nகூற்று (A) : டெல்லிக்கு முழு மாநில அந்தஸ்து வழங்கப்படவில்லை.\nகாரணம் (R) : இந்தியாவின் தலைநகராக இருப்பதால், அது ஒரு சிறப்பு அந்தஸ்தைப் பெற்றுள்ளது.\n\nகுறியீடுகள்:",
+                options: {
+                    A: "(A) மற்றும் (R) இரண்டும் சரியானவை மற்றும் (R) என்பது (A) இன் சரியான விளக்கம்",
+                    B: "(A) மற்றும் (R) இரண்டும் சரியானவை மற்றும் (R) என்பது (A) இன் சரியான விளக்கம் அல்ல",
+                    C: "(A) என்பது சரியானது மற்றும் (R) சரியானது அல்ல",
+                    D: "(R) என்பது சரியானது மற்றும் (A) சரியானது அல்ல"
+                },
+                answer: "A"
+            },
+            {
+                id: 68,
+                category: "பொது அறிவு",
+                question: "68. ராஜீவ் ஆவாஸ் யோஜனாவின் நோக்கம் இந்தியாவை",
+                options: {
+                    A: "கால்வாய் இல்லாததாக மாற்றுவதாகும்",
+                    B: "சேரி இல்லாததாக மாற்றுவதாகும்",
+                    C: "கொசு இல்லாததாக மாற்றுவதாகும்",
+                    D: "மேற்கூறியவற்றில் எதுவுமில்லை."
+                },
+                answer: "B"
+            },
+            {
+                id: 69,
+                category: "பொது அறிவு",
+                question: "69. X இன் 5% வருமானம் Y இன் 15% வருமானத்திற்குச் சமம் மற்றும் Y இன் 10% வருமானம் Z இன் 20% வருமானத்திற்குச் சமம். Z இன் வருமானம் ரூ.3,000/- எனில், X, Y மற்றும் Z இன் மொத்த வருமானம் ரூபாயில் ___",
+                options: {
+                    A: "ரூ.28,000",
+                    B: "ரூ.12,000",
+                    C: "ரூ.27,000",
+                    D: "ரூ.16,000."
+                },
+                answer: "C"
+            },
+            {
+                id: 70,
+                category: "பொது அறிவு",
+                question: "70. “The Phantoms in the Brain” புத்தகத்தின் ஆசிரியர் யார்?",
+                options: {
+                    A: "ரஸ்கின் பாண்ட்",
+                    B: "விக்ரம் சேத்",
+                    C: "V.S. சுப்பிரமணியன் ராமச்சந்திரன்",
+                    D: "அனிதா தேசாய்"
+                },
+                answer: "C"
+            },
+            {
+                id: 71,
+                category: "பொது அறிவு",
+                question: "71. இந்திய தலைமை நீதிபதிகளின் காலவரிசைப்படி பின்வருமாறு;\n1) யோகேஷ் குமார் சபர்வால்\n2) சரோஷ் ஹோமி கபாடியா\n3) கே.ஜி.பாலகிருஷ்ணன்\n4) அல்டமாஸ் கபீர்\n\nகுறியீடுகள்:",
+                options: {
+                    A: "1, 2, 3, 4",
+                    B: "1, 3, 2, 4",
+                    C: "1, 2, 4, 3",
+                    D: "2, 4, 3, 1"
+                },
+                answer: "B"
+            },
+            {
+                id: 72,
+                category: "பொது அறிவு",
+                question: "72. இந்தியாவின் 14வது நிதி ஆணையத்தின் தலைவர் யார்?",
+                options: {
+                    A: "மான்டெக் சிங் அலுவாலியா",
+                    B: "சி. ரங்கராஜன்",
+                    C: "Y.V. ரெட்டி",
+                    D: "விஜய் கேல்கர்"
+                },
+                answer: "C"
+            },
+            {
+                id: 73,
+                category: "பொது அறிவு",
+                question: "73. பின்வருவனவற்றில் எது பிப்ரவரி 3, 2013 அன்று நீதிபதி வர்மா குழு அறிக்கையின் முக்கிய பரிந்துரை?",
+                options: {
+                    A: "கல்வி மூலம் பாலின விழிப்புணர்வு",
+                    B: "மனித கடத்தலை முடிவுக்குக் கொண்டுவருதல்",
+                    C: "மோதல் மண்டலங்களில் பாதுகாப்புச் சட்டங்களை மறுபரிசீலனை செய்தல்",
+                    D: "அரிதிலும் அரிதான வழக்குகளில் மரண தண்டனையைப் பரிந்துரைத்தல்."
+                },
+                answer: "D"
+            },
+            {
+                id: 74,
+                category: "பொது அறிவு",
+                question: "74. பூச்சிகளின் சுவாச வகையுடன் தொடர்புடைய பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தவும்:\n\nபட்டியல் I\na) ஹோலோப்னஸ்டிக்\nb) மெட்டாப்னஸ்டிக்\nc) ப்ராப்னஸ்டிக்\nd) பிராஞ்சிப்னஸ்டிக்\ne) ஆம்பினஸ்டிக்\n\nபட்டியல் II\n1) ஸ்பிரக்கில்கள் செவுள்களால் மாற்றப்படுகின்றன\n2) முன்தோராசிக் செவுள்கள் மட்டுமே திறந்திருக்கும்\n3) அனைத்து ஸ்பிரக்கில்கள் திறந்திருக்கும்\n4) முன்தோர்சிக் மற்றும் பின்புற வயிற்று ஸ்பிரக்கில்கள் திறந்திருக்கும்\n5) கடைசி ஜோடி சுழல்கள் மட்டுமே திறந்திருக்கும்\n\nகுறியீடுகள்: a b c d e",
+                options: {
+                    A: "2 1 4 3 5",
+                    B: "3 5 2 1 4",
+                    C: "5 1 2 4 3",
+                    D: "4 2 5 3 1"
+                },
+                answer: "B"
+            },
+            {
+                id: 75,
+                category: "பொது அறிவு",
+                question: "75. வைட்டமின் D அதிகமுள்ளது",
+                options: {
+                    A: "வெண்ணெயை",
+                    B: "அரிசி",
+                    C: "கோதுமை",
+                    D: "கரும்பு"
+                },
+                answer: "A"
+            },
+            {
+                id: 76,
+                category: "பொது அறிவு",
+                question: "76. பின்வரும் இணைகளில் எது சரியாகப் பொருந்துகிறது?",
+                options: {
+                    A: "ரஞ்சித் சிங் - பிளாசி போர்",
+                    B: "திப்பு சுல்தான் - அமிர்தசரஸ் ஒப்பந்தம்",
+                    C: "ஹெக்டர் முந்த்ரோ - பக்ஸர் போர்",
+                    D: "வாட்சன் - ஸ்ரீரங்க பட்டின ஒப்பந்தம்"
+                },
+                answer: "C"
+            },
+            {
+                id: 77,
+                category: "பொது அறிவு",
+                question: "77. பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தவும்:\n\nபட்டியல் I\na) ஆத்மிய சபை\nb) பிரார்த்தனா சபை\nc) ஆர்ய சமாஜ்\nd) டெக்கான் கல்விச் சங்கம்\n\nList II\n1) எம்.ஜி.ரேனடே\n2) ராஜா ராம் மோகன் ராய்\n3) தயானந்த சரஸ்வதி\n4) ஆத்மராம் பாண்டுரங்\n\nகுறியீடுகள்: a b c d",
+                options: {
+                    A: "2 4 3 1",
+                    B: "1 3 2 4",
+                    C: "4 3 2 1",
+                    D: "3 2 1 4"
+                },
+                answer: "A"
+            },
+            {
+                id: 78,
+                category: "பொது அறிவு",
+                question: "78. பிற்படுத்தப்பட்ட சமூகங்களுக்கு 27% இடஒதுக்கீட்டை எந்தக் குழு பரிந்துரைத்தது?",
+                options: {
+                    A: "சர்க்காரியா கமிஷன்",
+                    B: "மண்டல் கமிஷன்",
+                    C: "காலேல்கர் கமிஷன்",
+                    D: "ஷா கமிஷன்"
+                },
+                answer: "B"
+            },
+            {
+                id: 79,
+                category: "பொது அறிவு",
+                question: "79. இந்திய அரசியலமைப்பின் எந்த அட்டவணை பஞ்சாயத்துகளின் அதிகாரங்கள் மற்றும் பொறுப்பைப் பற்றி குறிப்பிடுகிறது?",
+                options: {
+                    A: "ஏழாவது அட்டவணை",
+                    B: "ஒன்பதாவது அட்டவணை",
+                    C: "பதினொன்றாவது அட்டவணை",
+                    D: "பன்னிரண்டாவது அட்டவணை"
+                },
+                answer: "C"
+            },
+            {
+                id: 80,
+                category: "பொது அறிவு",
+                question: "80. எந்த ஐந்தாண்டு திட்டம் வரை, அதிகாரமளிப்பு உத்தி வளர்ச்சியுடன் இணைக்கப்பட்டிருந்தது?",
+                options: {
+                    A: "ஐந்தாவது ஐந்தாண்டு திட்டம்",
+                    B: "ஆறாவது ஐந்தாண்டு திட்டம்",
+                    C: "ஏழாவது ஐந்தாண்டு திட்டம்",
+                    D: "எட்டாவது ஐந்தாண்டு திட்டம்"
+                },
+                answer: "A"
+            },
+            {
+                id: 81,
+                category: "இந்திய புவியியல்",
+                question: "81. இந்தியாவில் அதிக மக்கள் தொகை அடர்த்தி கொண்ட மாநிலம் எது?",
+                options: {
+                    A: "உத்தரப் பிரதேசம்",
+                    B: "பீகார்",
+                    C: "மகாராஷ்டிரா",
+                    D: "மேற்கு வங்கம்"
+                },
+                answer: "B"
+            },
+            {
+                id: 82,
+                category: "இந்திய புவியியல்",
+                question: "82. இந்தியாவின் தலைநகரம் எது?",
+                options: {
+                    A: "மும்பை",
+                    B: "புது தில்லி",
+                    C: "கொல்கத்தா",
+                    D: "பெங்களூரு"
+                },
+                answer: "B"
+            },
+            {
+                id: 83,
+                category: "இந்திய புவியியல்",
+                question: "83. \"ஐந்து நதிகளின் நிலம்\" என்று அழைக்கப்படும் இந்திய மாநிலம் எது?",
+                options: {
+                    A: "பஞ்சாப்",
+                    B: "ஹரியானா",
+                    C: "குஜராத்",
+                    D: "ராஜஸ்தான்"
+                },
+                answer: "A"
+            },
+            {
+                id: 84,
+                category: "இந்திய புவியியல்",
+                question: "84. இந்தியாவில் அதிக எண்ணிக்கையிலான பேசும் நபர்களைக் கொண்ட மொழி எது?",
+                options: {
+                    A: "இந்தி",
+                    B: "பெங்காலி",
+                    C: "தெலுங்கு",
+                    D: "மராத்தி"
+                },
+                answer: "A"
+            },
+            {
+                id: 85,
+                category: "இந்திய புவியியல்",
+                question: "85. இந்தியாவின் எந்தப் பகுதி பழங்குடி மக்கள்தொகைக்கு பெயர் பெற்றது?",
+                options: {
+                    A: "வடக்கு சமவெளி",
+                    B: "மேற்கு பாலைவனம்",
+                    C: "மத்திய இந்தியா",
+                    D: "வடகிழக்கு இந்தியா"
+                },
+                answer: "D"
+            },
+            {
+                id: 86,
+                category: "இந்திய புவியியல்",
+                question: "86. பெரும்பான்மையான இந்தியர்களின் முதன்மையான தொழில் என்ன?",
+                options: {
+                    A: "தொழில்",
+                    B: "விவசாயம்",
+                    C: "சேவைகள்",
+                    D: "சுரங்கம்"
+                },
+                answer: "B"
+            },
+            {
+                id: 87,
+                category: "இந்திய புவியியல்",
+                question: "87. \"இந்தியாவின் சிலிக்கான் பள்ளத்தாக்கு\" என்று அழைக்கப்படும் இந்திய நகரம் எது?",
+                options: {
+                    A: "ஹைதராபாத்",
+                    B: "புனே",
+                    C: "பெங்களூரு",
+                    D: "சென்னை"
+                },
+                answer: "C"
+            },
+            {
+                id: 88,
+                category: "இந்திய புவியியல்",
+                question: "88. இந்தியாவின் அதிகாரப்பூர்வ நாணயம் என்ன?",
+                options: {
+                    A: "ரூபாய்",
+                    B: "டாலர்",
+                    C: "யூரோ",
+                    D: "யென்"
+                },
+                answer: "A"
+            },
+            {
+                id: 89,
+                category: "இந்திய புவியியல்",
+                question: "89. பரப்பளவில் இந்தியாவில் மிகப்பெரிய மாநிலம் எது?",
+                options: {
+                    A: "மகாராஷ்டிரா",
+                    B: "மத்தியப் பிரதேசம்",
+                    C: "ராஜஸ்தான்",
+                    D: "உத்தரப் பிரதேசம்"
+                },
+                answer: "C"
+            },
+            {
+                id: 90,
+                category: "இந்திய புவியியல்",
+                question: "90. பாலிவுட் என்று அழைக்கப்படும் திரைப்படத் துறைக்கு பிரபலமான நகரம் எது?",
+                options: {
+                    A: "சென்னை",
+                    B: "மும்பை",
+                    C: "கொல்கத்தா",
+                    D: "ஹைதராபாத்"
+                },
+                answer: "B"
+            },
+            {
+                id: 91,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "91. காலநிலை மாற்றம் குறித்த பாரிஸ் ஒப்பந்தம் என்பது 2015 ஆம் ஆண்டு பிரான்சின் பாரிஸில் நடைபெற்ற ஐக்கிய நாடுகளின் காலநிலை மாற்றம் குறித்த மாநாட்டில் (COP21) ஏற்றுக்கொள்ளப்பட்ட ஒரு சர்வதேச சட்டப்பூர்வ ஒப்பந்தமாகும். இந்த ஒப்பந்தம் ___ ஆம் ஆண்டில் நடைமுறைக்கு வந்தது",
+                options: {
+                    A: "2015",
+                    B: "2016",
+                    C: "2019",
+                    D: "2021"
+                },
+                answer: "B"
+            },
+            {
+                id: 92,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "92. பின்வரும் இணைகளில் எது சரியானதல்ல?\nI. CER – Certified Emission Reduction\nII. ERU – Emission Reduction Units\nIII. ITMO – Internationally Transferred Mitigation Outcome",
+                options: {
+                    A: "I மற்றும் II சரியானவை",
+                    B: "II மற்றும் III சரியானவை",
+                    C: "I மற்றும் III சரியானவை",
+                    D: "அனைத்தும் சரியானவை."
+                },
+                answer: "D"
+            },
+            {
+                id: 93,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "93. 2024 ஆம் ஆண்டிற்கான நோபல் பரிசு வென்றவர்கள் தொடர்பான பின்வரும் கூற்றுகளைக் கவனியுங்கள்.\nI. ஹிரோஷிமா மற்றும் நாகசாகி அணுகுண்டு தாக்குதலில் உயிர் பிழைத்தவர்களுக்காகப் பாடுபடும் ஜப்பானிய அமைப்பான நிஹான் ஹிடான்கியோ, 2024 ஆம் ஆண்டு அமைதிக்கான நோபல் பரிசை வென்றது\nII. தென் கொரிய எழுத்தாளர் ஹான் காங், 2024 ஆம் ஆண்டு இலக்கியத்திற்கான நோபல் பரிசை வென்றார்.\nIII. டாரன் அசெமோக்லு, சைமன் ஜான்சன் மற்றும் ஜேம்ஸ் ஏ. ராபின்சன் ஆகியோர் 2024 ஆம் ஆண்டு பொருளாதாரத்திற்கான நோபல் பரிசை வென்றனர்.\nIV. ஜான் ஜே. ஹாப்ஃபீல்ட் மற்றும் ஜெஃப்ரி இ. ஹின்டன் ஆகியோர் 2024 ஆம் ஆண்டு வேதியியலுக்கான நோபல் பரிசை வென்றனர்.\n\nமேற்கண்ட கூற்றுகளில் எது சரியானது?",
+                options: {
+                    A: "I, II, III சரியானது",
+                    B: "I, II, IV சரியானது",
+                    C: "II, III, IV சரியானது",
+                    D: "I, III, IV சரியானது"
+                },
+                answer: "A"
+            },
+            {
+                id: 94,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "94. 2021 ஆம் ஆண்டு ஸ்காட்லாந்தின் கிளாஸ்கோவில் நடைபெற்ற 26வது ஐக்கிய நாடுகளின் காலநிலை மாற்ற மாநாடு தொடர்பான பின்வரும் கூற்றுகளில் எது சரியானது/சரியானது?\nI. அமேசான் மழைக்காடுகளில் 60% காடுகளின் இருப்பிடமாக இருக்கும் பிரேசில், 2030 ஆம் ஆண்டுக்குள் காடழிப்பை நிறுத்தி, மீண்டும் காடுகளாக மாற்றுவதாக உறுதியளித்தது.\nII. கனடா, ரஷ்யா உட்பட உலகின் 85% காடுகளைக் கொண்ட 100க்கும் மேற்பட்ட நாடுகளின் தலைவர்கள், 2030 ஆம் ஆண்டுக்குள் காடழிப்பை முடிவுக்குக் கொண்டுவர ஒப்புக்கொண்டனர்.\nIII. பாரிஸ் ஒப்பந்தத்தின் பிரிவு 6, சர்வதேச கார்பன் சந்தைக்கான விதிகளை விவரிக்கிறது.\nIV. 2030 ஆம் ஆண்டுக்கு முன்னர் மீத்தேன் வெளியேற்றத்தை 30% குறைப்பதற்கான ஒப்பந்தத்தில் ஆஸ்திரேலியா, சீனா, ரஷ்யா, இந்தியா மற்றும் ஈரான் ஆகியவை கையெழுத்திட்டன.\nV. கார்பன் டை ஆக்சைடை வெளியிடுவதில் மூன்றாவது பெரிய நாடான இந்தியா, 2070 ஆம் ஆண்டுக்குள் நிகர பூஜ்ஜியமாக இருக்க திட்டமிடும் சமீபத்திய இலக்கு தேதியை நிர்ணயித்தது, அதே நேரத்தில் கார்பன் டை ஆக்சைடை அதிகம் வெளியிடும் சீனா, அதை 2060 ஆக நிர்ணயித்தது.",
+                options: {
+                    A: "I, II, III, V ஆகியவை சரியானவை",
+                    B: "II, III, IV, V ஆகியவை சரியானவை",
+                    C: "I, III, IV, V ஆகியவை சரியானவை",
+                    D: "அனைத்தும் சரியானவை"
+                },
+                answer: "A"
+            },
+            {
+                id: 95,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "95. ஜனவரி 1, 2025 அன்று, மத்திய பாதுகாப்பு அமைச்சகம் 2025 ஆம் ஆண்டை ___ ஆக அறிவித்துள்ளது.",
+                options: {
+                    A: "அமைதி ஆண்டு",
+                    B: "சீர்திருத்த ஆண்டு",
+                    C: "போர் ஆண்டு",
+                    D: "மகிழ்ச்சி ஆண்டு"
+                },
+                answer: "B"
+            },
+            {
+                id: 96,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "96. பிரதம மந்திரி தன் தானிய கிருஷி யோஜனா பற்றிய பின்வரும் கூற்றுகள் சரியானவையா ?\nI. விவசாயத்தில் சவால்களை எதிர்கொள்ளும் 100 மாவட்டங்களில் விவசாயிகளை ஆதரிப்பதை நோக்கமாகக் கொண்ட ஒரு புதிய முயற்சி இது.\nII. இந்தப் பகுதிகளில் பயிர் விளைச்சல் குறைவாக உள்ளது, மேலும் விவசாயிகள் பெரும்பாலும் நிதி உதவியைப் பெற சிரமப்படுகிறார்கள்.\nIII. மாநில அரசாங்கத்துடன் இணைந்து இந்தத் திட்டம், நாட்டின் 100 மாவட்டங்களை உள்ளடக்குவதை நோக்கமாகக் கொண்டுள்ளது, மேலும் சுமார் 1.7 கோடி விவசாயிகள் இதன் மூலம் பயனடைவார்கள்.\nIV. விவசாயிகளின் இடம்பெயர்வை ஊக்குவிக்க கிராமப்புறங்களில் வாய்ப்புகளை உருவாக்குவதே இந்தத் திட்டத்தின் நோக்கமாகும்.",
+                options: {
+                    A: "I, II, III சரியானவை",
+                    B: "II, III, IV சரியானவை",
+                    C: "I, III, IV சரியானவை",
+                    D: "அனைத்தும் சரியானவை"
+                },
+                answer: "A"
+            },
+            {
+                id: 97,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "97. தேசிய உற்பத்தி இயக்கம் என்பது __ இல் கவனம் செலுத்தும் மத்திய அரசின் இயக்கமாகும்",
+                options: {
+                    A: "உணவு தானியங்களின் உற்பத்தியை அதிகரித்தல்",
+                    B: "தீவிர விவசாய பயிர்ச்செய்கை",
+                    C: "பொம்மைகள் உற்பத்தியில் ஈடுபட்டுள்ள சிறு, நடுத்தர மற்றும் பெரிய தொழில்களுக்கான மேக் இன் இந்தியா திட்டத்தை மேலும் மேம்படுத்துதல்.",
+                    D: "மின்னணுப் பொருட்களின் உற்பத்தியில் அதிகரிப்பு."
+                },
+                answer: "C"
+            },
+            {
+                id: 98,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "98. 2025 ஆஸ்திரேலிய ஓபன் டென்னிஸ் போட்டி ஆண்கள் ஒற்றையர் பட்டத்தை வென்றவர்",
+                options: {
+                    A: "அலெக்சாண்டர் ஸ்வெரெவ்",
+                    B: "நோவக் ஜோகோவிச்",
+                    C: "ஜானிக் சின்னர்",
+                    D: "ரஃபேல் நடால்"
+                },
+                answer: "C"
+            },
+            {
+                id: 99,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "99. 2024 அமைதிக்கான நோபல் பரிசை வென்றவர் யார்?",
+                options: {
+                    A: "ஜெஃப்ரி ஹின்டன்",
+                    B: "மைக்கேல் தலகிராண்ட்",
+                    C: "ஜேம்ஸ் ஏ ராபின்சன்",
+                    D: "நிஹான் ஹிடான்கியோ"
+                },
+                answer: "D"
+            },
+            {
+                id: 100,
+                category: "நடப்பு நிகழ்வுகள்",
+                question: "100. 2024 எம்.எஸ்.சுவாமிநாதன் விருதை வென்றவர் யார்?",
+                options: {
+                    A: "டாக்டர்.பொடுபள்ளி மாருதி பிரசன்னா",
+                    B: "ஜான் ஜே. ஹோப்ஃபீல்ட்",
+                    C: "ஆண்ட்ரூ ஜி.பார்டோ",
+                    D: "கேரி ஃபோவ்லர்"
+                },
+                answer: "A"
+            }
+        ];
+
+        // Application State
+        let currentIndex = 0;
+        const userAnswers = {}; // Map of questionIndex -> selectedOption ('A' | 'B' | 'C' | 'D')
+
+        // DOM Elements
+        const questionIndicator = document.getElementById('questionIndicator');
+        const questionBadge = document.getElementById('questionBadge');
+        const sectionTag = document.getElementById('sectionTag');
+        const questionText = document.getElementById('questionText');
+        const optionsContainer = document.getElementById('optionsContainer');
+        const answerRevealBox = document.getElementById('answerRevealBox');
+        const answerStatusIcon = document.getElementById('answerStatusIcon');
+        const answerFeedbackTitle = document.getElementById('answerFeedbackTitle');
+        const correctAnswerDetail = document.getElementById('correctAnswerDetail');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const nextBtnText = document.getElementById('nextBtnText');
+        const progressBar = document.getElementById('progressBar');
+
+        // Counters
+        const correctCountEl = document.getElementById('correctCount');
+        const wrongCountEl = document.getElementById('wrongCount');
+        const attemptedCountEl = document.getElementById('attemptedCount');
+
+        // Quick Jump Drawer Elements
+        const quickJumpDrawer = document.getElementById('quickJumpDrawer');
+        const drawerBackdrop = document.getElementById('drawerBackdrop');
+        const drawerPanel = document.getElementById('drawerPanel');
+        const quickJumpGrid = document.getElementById('quickJumpGrid');
+        const drawerSummaryText = document.getElementById('drawerSummaryText');
+        const openQuickJumpBtn = document.getElementById('openQuickJumpBtn');
+        const closeQuickJumpBtn = document.getElementById('closeQuickJumpBtn');
+        const closeDrawerFooterBtn = document.getElementById('closeDrawerFooterBtn');
+
+        // Scorecard Modal Elements
+        const scorecardModal = document.getElementById('scorecardModal');
+        const scorecardBackdrop = document.getElementById('scorecardBackdrop');
+        const openScorecardBtn = document.getElementById('openScorecardBtn');
+        const closeScorecardBtn = document.getElementById('closeScorecardBtn');
+        const closeScorecardFooterBtn = document.getElementById('closeScorecardFooterBtn');
+        const resetQuizBtn = document.getElementById('resetQuizBtn');
+        const modalAttempted = document.getElementById('modalAttempted');
+        const modalCorrect = document.getElementById('modalCorrect');
+        const modalWrong = document.getElementById('modalWrong');
+        const modalAccuracy = document.getElementById('modalAccuracy');
+
+        /**
+         * Anti-Copy & Security Protection
+         */
+        let toastTimeout = null;
+        function showProtectionWarning() {
+            const toast = document.getElementById('protectionToast');
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2500);
+        }
+
+        document.addEventListener('copy', (e) => {
+            e.preventDefault();
+            showProtectionWarning();
+        });
+
+        document.addEventListener('cut', (e) => {
+            e.preventDefault();
+            showProtectionWarning();
+        });
+
+        document.addEventListener('paste', (e) => {
+            e.preventDefault();
+        });
+
+        document.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+            showProtectionWarning();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            const key = e.key.toLowerCase();
+            // Block Ctrl/Cmd + C, U, S, P, A, X
+            if ((e.ctrlKey || e.metaKey) && ['c', 'u', 's', 'p', 'a', 'x'].includes(key)) {
+                e.preventDefault();
+                showProtectionWarning();
+            }
+            // Block F12 and Ctrl+Shift+I / J / C
+            if (e.key === 'F12' || ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i', 'j', 'c'].includes(key))) {
+                e.preventDefault();
+                showProtectionWarning();
+            }
+        });
+
+        /**
+         * Compute Live Statistics
+         */
+        function updateStats() {
+            let correct = 0;
+            let wrong = 0;
+            const attempted = Object.keys(userAnswers).length;
+
+            for (const [idxStr, selected] of Object.entries(userAnswers)) {
+                const idx = parseInt(idxStr, 10);
+                if (quizQuestions[idx].answer === selected) {
+                    correct++;
+                } else {
+                    wrong++;
+                }
+            }
+
+            correctCountEl.textContent = correct;
+            wrongCountEl.textContent = wrong;
+            attemptedCountEl.textContent = attempted;
+            drawerSummaryText.textContent = `Attempted: ${attempted} of ${quizQuestions.length}`;
+
+            modalAttempted.textContent = attempted;
+            modalCorrect.textContent = correct;
+            modalWrong.textContent = wrong;
+            const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+            modalAccuracy.textContent = `${accuracy}%`;
+        }
+
+        /**
+         * Render Current Question & Options
+         */
+        function renderQuestion() {
+            const q = quizQuestions[currentIndex];
+            const selectedOption = userAnswers[currentIndex] || null;
+            const isAnswered = selectedOption !== null;
+
+            // Update Headers & Progress
+            questionIndicator.textContent = `${currentIndex + 1} / ${quizQuestions.length}`;
+            questionBadge.textContent = `கேள்வி எண் ${q.id} (Question No. ${q.id})`;
+            sectionTag.textContent = q.category;
+            progressBar.style.width = `${((currentIndex + 1) / quizQuestions.length) * 100}%`;
+
+            // Set Question Text
+            questionText.textContent = q.question;
+
+            // Render Options with Checkboxes
+            optionsContainer.innerHTML = '';
+            const optionKeys = ['A', 'B', 'C', 'D'];
+
+            optionKeys.forEach((key) => {
+                const optionValue = q.options[key];
+                const isSelected = selectedOption === key;
+                const isCorrectOption = q.answer === key;
+
+                // Determine row styling based on selection state
+                let rowClasses = "flex items-center gap-3.5 p-3.5 sm:p-4 rounded-xl border-2 transition-all ";
+                let checkboxClasses = "custom-checkbox ";
+
+                if (!isAnswered) {
+                    rowClasses += "border-slate-200 bg-white hover:border-blue-400 hover:bg-blue-50/40 cursor-pointer";
+                } else {
+                    if (isCorrectOption) {
+                        rowClasses += "border-emerald-500 bg-emerald-50/80";
+                        if (isSelected) checkboxClasses += "correct-box ";
+                    } else if (isSelected && !isCorrectOption) {
+                        rowClasses += "border-rose-500 bg-rose-50/80";
+                        checkboxClasses += "wrong-box ";
+                    } else {
+                        rowClasses += "border-slate-200 bg-slate-50/60 opacity-75";
+                    }
+                }
+
+                const labelEl = document.createElement('label');
+                labelEl.className = rowClasses;
+                labelEl.setAttribute('for', `opt_${q.id}_${key}`);
+
+                const checkboxEl = document.createElement('input');
+                checkboxEl.type = 'checkbox';
+                checkboxEl.id = `opt_${q.id}_${key}`;
+                checkboxEl.className = checkboxClasses;
+                checkboxEl.checked = isSelected;
+                checkboxEl.disabled = isAnswered;
+
+                // Handle Checkbox Click / Option Selection
+                if (!isAnswered) {
+                    checkboxEl.addEventListener('change', () => {
+                        handleOptionSelect(key);
+                    });
+                }
+
+                const badgeEl = document.createElement('span');
+                badgeEl.className = `w-7 h-7 rounded-lg flex items-center justify-center text-xs sm:text-sm font-bold shrink-0 ${
+                    isAnswered && isCorrectOption
+                        ? 'bg-emerald-600 text-white'
+                        : isAnswered && isSelected && !isCorrectOption
+                        ? 'bg-rose-600 text-white'
+                        : 'bg-slate-100 text-slate-700 border border-slate-300'
+                }`;
+                badgeEl.textContent = key;
+
+                const textEl = document.createElement('span');
+                textEl.className = "text-sm sm:text-base font-medium text-slate-800 flex-grow leading-relaxed";
+                textEl.textContent = optionValue;
+
+                labelEl.appendChild(checkboxEl);
+                labelEl.appendChild(badgeEl);
+                labelEl.appendChild(textEl);
+                optionsContainer.appendChild(labelEl);
+            });
+
+            // Reveal Hidden Answer Box if Answered
+            if (isAnswered) {
+                const isUserCorrect = selectedOption === q.answer;
+                answerRevealBox.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-300', 'bg-rose-50', 'border-rose-300');
+
+                if (isUserCorrect) {
+                    answerRevealBox.classList.add('bg-emerald-50', 'border-emerald-300');
+                    answerStatusIcon.innerHTML = `
+                        <div class="w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>`;
+                    answerFeedbackTitle.className = "text-sm sm:text-base font-bold text-emerald-800";
+                    answerFeedbackTitle.textContent = `மிகச் சரி! நீங்கள் (${selectedOption}) ஐத் தேர்ந்தெடுத்துள்ளீர்கள்.`;
+                } else {
+                    answerRevealBox.classList.add('bg-rose-50', 'border-rose-300');
+                    answerStatusIcon.innerHTML = `
+                        <div class="w-7 h-7 rounded-full bg-rose-600 text-white flex items-center justify-center">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </div>`;
+                    answerFeedbackTitle.className = "text-sm sm:text-base font-bold text-rose-800";
+                    answerFeedbackTitle.textContent = `தவறான பதில்! நீங்கள் (${selectedOption}) ஐத் தேர்ந்தெடுத்துள்ளீர்கள்.`;
+                }
+
+                correctAnswerDetail.textContent = `சரியான பதில் (Correct Answer) : (${q.answer}) ${q.options[q.answer]}`;
+            } else {
+                answerRevealBox.classList.add('hidden');
+            }
+
+            // Update Bottom Navigation Buttons
+            prevBtn.disabled = currentIndex === 0;
+            if (currentIndex === quizQuestions.length - 1) {
+                nextBtnText.textContent = 'Finish / Scorecard';
+            } else {
+                nextBtnText.textContent = 'Next';
+            }
+        }
+
+        /**
+         * Handle Selecting an Option Checkbox
+         */
+        function handleOptionSelect(optionKey) {
+            if (userAnswers[currentIndex]) return;
+            userAnswers[currentIndex] = optionKey;
+            updateStats();
+            renderQuestion();
+            renderQuickJumpGrid();
+        }
+
+        /**
+         * Build & Update Quick Jump 1-100 Grid
+         */
+        function renderQuickJumpGrid() {
+            quickJumpGrid.innerHTML = '';
+
+            quizQuestions.forEach((q, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = q.id;
+
+                const isCurrent = idx === currentIndex;
+                const userPick = userAnswers[idx];
+
+                let classes = "h-10 rounded-lg font-bold text-xs sm:text-sm transition flex items-center justify-center cursor-pointer ";
+
+                if (userPick) {
+                    if (userPick === q.answer) {
+                        classes += "bg-emerald-600 text-white hover:bg-emerald-700 ";
+                    } else {
+                        classes += "bg-rose-600 text-white hover:bg-rose-700 ";
+                    }
+                } else {
+                    classes += "bg-white text-slate-700 border border-slate-300 hover:bg-blue-50 hover:border-blue-400 ";
+                }
+
+                if (isCurrent) {
+                    classes += "ring-2 ring-offset-1 ring-amber-400 ";
+                    if (!userPick) {
+                        classes = "h-10 rounded-lg font-bold text-xs sm:text-sm transition flex items-center justify-center cursor-pointer bg-blue-900 text-white ring-2 ring-offset-1 ring-amber-400";
+                    }
+                }
+
+                btn.className = classes;
+                btn.addEventListener('click', () => {
+                    currentIndex = idx;
+                    renderQuestion();
+                    renderQuickJumpGrid();
+                    closeQuickJump();
+                });
+
+                quickJumpGrid.appendChild(btn);
+            });
+        }
+
+        /**
+         * Quick Jump Drawer Controls
+         */
+        function openQuickJump() {
+            renderQuickJumpGrid();
+            quickJumpDrawer.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                drawerBackdrop.classList.remove('opacity-0');
+                drawerPanel.classList.remove('translate-x-full');
+            });
+        }
+
+        function closeQuickJump() {
+            drawerBackdrop.classList.add('opacity-0');
+            drawerPanel.classList.add('translate-x-full');
+            setTimeout(() => {
+                quickJumpDrawer.classList.add('hidden');
+            }, 260);
+        }
+
+        openQuickJumpBtn.addEventListener('click', openQuickJump);
+        closeQuickJumpBtn.addEventListener('click', closeQuickJump);
+        closeDrawerFooterBtn.addEventListener('click', closeQuickJump);
+        drawerBackdrop.addEventListener('click', closeQuickJump);
+
+        /**
+         * Scorecard Modal Controls
+         */
+        function openScorecard() {
+            updateStats();
+            scorecardModal.classList.remove('hidden');
+        }
+
+        openScorecardBtn.addEventListener('click', openScorecard);
+
+        function closeScorecard() {
+            scorecardModal.classList.add('hidden');
+        }
+
+        closeScorecardBtn.addEventListener('click', closeScorecard);
+        closeScorecardFooterBtn.addEventListener('click', closeScorecard);
+        scorecardBackdrop.addEventListener('click', closeScorecard);
+
+        resetQuizBtn.addEventListener('click', () => {
+            for (const key in userAnswers) {
+                delete userAnswers[key];
+            }
+            currentIndex = 0;
+            updateStats();
+            renderQuestion();
+            renderQuickJumpGrid();
+            closeScorecard();
+        });
+
+        /**
+         * Previous & Next Button Event Listeners
+         */
+        prevBtn.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (currentIndex < quizQuestions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                openScorecard();
+            }
+        });
+
+        // Initial Render on Page Load
+        window.addEventListener('DOMContentLoaded', () => {
+            updateStats();
+            renderQuestion();
+            renderQuickJumpGrid();
+        });
+    </script>
+</body>
+</html>
